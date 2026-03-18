@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Owais Smart AI – Intelligent Customer Support Chatbot</title>
+  <meta name="description" content="Owais Smart AI is an intelligent AI-powered virtual assistant that handles customer inquiries using advanced NLP technology. Available 24/7 on any platform." />
+  <meta name="keywords" content="AI chatbot, customer support, NLP, virtual assistant, HexSoft" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════ LANDING PAGE ═══════════════════ -->
+<div id="landingPage" class="page active">
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <div class="nav-logo">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="18" fill="url(#logoGrad)"/>
+          <path d="M12 16h16M12 20h10M12 24h14" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="28" cy="24" r="4" fill="white" opacity="0.9"/>
+          <defs>
+            <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#6C63FF"/>
+              <stop offset="1" stop-color="#A855F7"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <span class="nav-name">Owais Smart AI</span>
+    </div>
+    <div class="nav-links">
+      <a href="#features-section" class="nav-link">Features</a>
+      <a href="#how-it-works" class="nav-link">How it Works</a>
+      <a href="#stats-section" class="nav-link">Stats</a>
+      <button id="launchChatBtn" class="btn-primary nav-cta">Launch Chat →</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Powered by Advanced NLP & AI</span>
+      </div>
+      <h1 class="hero-title">
+        Meet <span class="gradient-text">Owais Smart AI</span><br/>
+        Your 24/7 Virtual<br/>Support Agent
+      </h1>
+      <p class="hero-subtitle">
+        Intelligent chatbot technology that understands natural language, 
+        resolves customer inquiries instantly, and scales effortlessly across 
+        all your platforms.
+      </p>
+      <div class="hero-actions">
+        <button id="startChatBtn" class="btn-primary btn-lg">
+          <span>Start Chatting Now</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="btn-ghost btn-lg" onclick="document.getElementById('how-it-works').scrollIntoView({behavior:'smooth'})">
+          See How It Works
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-num">99.9%</span>
+          <span class="stat-label">Uptime</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num">&lt;200ms</span>
+          <span class="stat-label">Response Time</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Businesses</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="chat-preview-card">
+        <div class="preview-header">
+          <div class="preview-avatar">
+            <svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="16" fill="url(#prevGrad)"/><path d="M10 14h16M10 18h10M10 22h13" stroke="white" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="prevGrad" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs></svg>
+          </div>
+          <div class="preview-info">
+            <span class="preview-name">Owais Smart AI</span>
+            <span class="preview-status"><span class="online-dot"></span>Online</span>
+          </div>
+        </div>
+        <div class="preview-messages">
+          <div class="preview-msg bot-msg">
+            <p>👋 Hello! How can I help you today?</p>
+          </div>
+          <div class="preview-msg user-msg">
+            <p>What are your pricing plans?</p>
+          </div>
+          <div class="preview-msg bot-msg">
+            <p>💰 Our plans start at just <strong>$9/month</strong>. We have Starter, Pro & Enterprise options!</p>
+          </div>
+          <div class="preview-msg user-msg">
+            <p>Is there a free trial?</p>
+          </div>
+          <div class="preview-msg bot-msg typing-preview">
+            <div class="typing-dots"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features-section" class="features-section">
+    <div class="section-header">
+      <span class="section-tag">Capabilities</span>
+      <h2 class="section-title">Everything You Need in<br/><span class="gradient-text">an AI Assistant</span></h2>
+      <p class="section-subtitle">Built with cutting-edge NLP technology to deliver human-like conversations at scale</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon purple">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z" fill="currentColor"/></svg>
+        </div>
+        <h3>NLP Understanding</h3>
+        <p>Advanced Natural Language Processing that understands intent, context, and sentiment in real-time conversations.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon blue">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="2"/><path d="M8 12h8M8 8h5M8 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Smart Responses</h3>
+        <p>Contextually aware replies powered by a hybrid NLP + AI engine that learns and adapts to your business needs.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon green">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-2a8 8 0 100-16 8 8 0 000 16zm1-8h4v2h-6V7h2v5z" fill="currentColor"/></svg>
+        </div>
+        <h3>24/7 Availability</h3>
+        <p>Never miss a customer query. Owais Smart AI works around the clock across all time zones with 99.9% uptime guarantee.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon pink">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Sentiment Analysis</h3>
+        <p>Detects customer emotions (positive, negative, neutral) and adapts response tone accordingly for empathetic support.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon orange">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 3h18v18H3V3zm4 4v10h10V7H7zm2 2h6v6H9V9z" fill="currentColor"/></svg>
+        </div>
+        <h3>Multi-Platform</h3>
+        <p>Deploy on websites, mobile apps, WhatsApp, Telegram, and social media — one bot, everywhere your customers are.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon teal">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M16 8v8M12 11v5M8 14v2M4 6h16a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Analytics Dashboard</h3>
+        <p>Real-time insights on conversations, user satisfaction, response accuracy, and performance metrics at a glance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section id="how-it-works" class="how-section">
+    <div class="section-header">
+      <span class="section-tag">Process</span>
+      <h2 class="section-title">How <span class="gradient-text">Owais Smart AI</span> Works</h2>
+    </div>
+    <div class="steps-container">
+      <div class="step-card">
+        <div class="step-number">01</div>
+        <div class="step-icon">💬</div>
+        <h3>User Sends Message</h3>
+        <p>Customer types a question or request in natural language on any platform.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step-card">
+        <div class="step-number">02</div>
+        <div class="step-icon">🧠</div>
+        <h3>NLP Processing</h3>
+        <p>Our AI analyzes intent, sentiment, and context using advanced NLP algorithms.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step-card">
+        <div class="step-number">03</div>
+        <div class="step-icon">⚡</div>
+        <h3>Smart Response</h3>
+        <p>The bot generates an accurate, personalized response in milliseconds.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step-card">
+        <div class="step-number">04</div>
+        <div class="step-icon">📊</div>
+        <h3>Learn & Improve</h3>
+        <p>Every conversation improves the bot's accuracy and understanding over time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section id="stats-section" class="stats-section">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-icon">🚀</span>
+        <span class="big-stat" data-target="500">0</span><span class="big-stat-suffix">+</span>
+        <p>Businesses Powered</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">💬</span>
+        <span class="big-stat" data-target="2000000">0</span><span class="big-stat-suffix">+</span>
+        <p>Messages Processed</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">⭐</span>
+        <span class="big-stat" data-target="96">0</span><span class="big-stat-suffix">%</span>
+        <p>Customer Satisfaction</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">⚡</span>
+        <span class="big-stat" data-target="180">0</span><span class="big-stat-suffix">ms</span>
+        <p>Avg Response Time</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-orb-1"></div>
+    <div class="cta-orb-2"></div>
+    <div class="cta-content">
+      <h2>Ready to Transform<br/><span class="gradient-text">Customer Experience?</span></h2>
+      <p>Join hundreds of businesses using Owais Smart AI to deliver exceptional support</p>
+      <button id="ctaLaunchBtn" class="btn-primary btn-xl">
+        Try Owais Smart AI Free →
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="nav-logo small">
+          <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" fill="url(#footGrad)"/><path d="M12 16h16M12 20h10M12 24h14" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="28" cy="24" r="4" fill="white" opacity="0.9"/><defs><linearGradient id="footGrad" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs></svg>
+        </div>
+        <span>Owais Smart AI by HexSoft Solutions</span>
+      </div>
+      <p class="footer-copy">© 2026 HexSoft Solutions. Built with ❤️ and AI.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ═══════════════════════════════════════════ CHAT PAGE ═══════════════════ -->
+<div id="chatPage" class="page">
+  <div class="chat-layout">
+
+    <!-- Sidebar -->
+    <aside class="chat-sidebar" id="chatSidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-brand">
+          <div class="nav-logo small">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" fill="url(#sideGrad)"/><path d="M12 16h16M12 20h10M12 24h14" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="28" cy="24" r="4" fill="white" opacity="0.9"/><defs><linearGradient id="sideGrad" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs></svg>
+          </div>
+          <span>Owais Smart AI</span>
+        </div>
+        <button id="closeSidebarBtn" class="icon-btn sidebar-close">✕</button>
+      </div>
+
+      <div class="sidebar-section">
+        <h4 class="sidebar-label">AI Engine Status</h4>
+        <div class="status-badge online" id="ollamaStatusBadge">
+          <div class="status-dot" style="background:#fbbf24;animation:none"></div>
+          <span>🧠 Checking...</span>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h4 class="sidebar-label">Quick Topics</h4>
+        <div class="quick-topics">
+          <button class="topic-chip" data-msg="What are your pricing plans?">💰 Pricing</button>
+          <button class="topic-chip" data-msg="What features do you offer?">✨ Features</button>
+          <button class="topic-chip" data-msg="I have a technical problem">🔧 Tech Support</button>
+          <button class="topic-chip" data-msg="I have an issue with my account">🔐 Account Help</button>
+          <button class="topic-chip" data-msg="What are your business hours?">🕐 Hours</button>
+          <button class="topic-chip" data-msg="How do I contact support?">📬 Contact</button>
+          <button class="topic-chip" data-msg="I want a refund">💳 Refunds</button>
+          <button class="topic-chip" data-msg="Tell me about Owais Smart AI">ℹ️ About</button>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h4 class="sidebar-label">Session Info</h4>
+        <div class="session-info">
+          <div class="info-row">
+            <span class="info-label">Messages</span>
+            <span class="info-val" id="msgCountSidebar">0</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Session</span>
+            <span class="info-val" id="sessionIdDisplay">—</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Engine</span>
+            <span class="info-val" id="engineDisplay">NLP + AI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-actions">
+        <button id="clearChatBtn" class="sidebar-btn danger">🗑️ Clear Chat</button>
+        <button id="backToLandingBtn" class="sidebar-btn">← Back to Home</button>
+      </div>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="chat-main">
+      <!-- Header -->
+      <header class="chat-header">
+        <button id="menuBtn" class="icon-btn" aria-label="Toggle menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </button>
+        <div class="chat-header-info">
+          <div class="chat-avatar">
+            <svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="16" fill="url(#chatGrad)"/><path d="M10 14h16M10 18h10M10 22h13" stroke="white" stroke-width="2" stroke-linecap="round"/><defs><linearGradient id="chatGrad" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs></svg>
+          </div>
+          <div>
+            <h2 class="chat-bot-name">Owais Smart AI</h2>
+            <p class="chat-bot-status"><span class="online-dot"></span>Always Online • Powered by NLP</p>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <button class="icon-btn" id="exportChatBtn" title="Export chat" aria-label="Export chat">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 15V3m0 12l-4-4m4 4l4-4M3 21h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Messages Container -->
+      <div class="messages-container" id="messagesContainer">
+        <div class="welcome-message">
+          <div class="welcome-avatar">
+            <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" fill="url(#welGrad)"/><path d="M16 24h28M16 30h18M16 36h22" stroke="white" stroke-width="2.5" stroke-linecap="round"/><circle cx="40" cy="36" r="5" fill="white" opacity="0.9"/><defs><linearGradient id="welGrad" x1="0" y1="0" x2="60" y2="60"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs></svg>
+          </div>
+          <h3>Welcome to Owais Smart AI! 👋</h3>
+          <p>I'm your AI-powered virtual assistant ready to help 24/7.<br/>Ask me anything about pricing, support, features, or more!</p>
+          <div class="welcome-chips">
+            <button class="welcome-chip" data-msg="Hello! What can you help me with?">👋 Say Hello</button>
+            <button class="welcome-chip" data-msg="What are your pricing plans?">💰 View Pricing</button>
+            <button class="welcome-chip" data-msg="I need technical support">🔧 Get Support</button>
+            <button class="welcome-chip" data-msg="Tell me about Owais Smart AI">🤖 About Owais Smart AI</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Typing Indicator -->
+      <div class="typing-indicator" id="typingIndicator">
+        <div class="typing-avatar">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" fill="url(#typGrad)"/><path d="M7 10h10M7 13h7" stroke="white" stroke-width="1.5" stroke-linecap="round"/><defs><linearGradient id="typGrad" x1="0" y1="0" x2="24" y2="24"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs></svg>
+        </div>
+        <div class="typing-bubble">
+          <div class="typing-dots"><span></span><span></span><span></span></div>
+        </div>
+        <span class="typing-label">Owais Smart AI is typing...</span>
+      </div>
+
+      <!-- Input Area -->
+      <div class="input-area">
+        <div class="input-wrapper">
+          <textarea 
+            id="messageInput" 
+            placeholder="Type your message here..." 
+            rows="1"
+            maxlength="500"
+            aria-label="Chat message input"
+          ></textarea>
+          <div class="input-meta">
+            <span class="char-counter" id="charCounter">0/500</span>
+            <div class="input-actions">
+              <button id="emojiBtn" class="icon-btn emoji-btn" title="Add emoji" aria-label="Add emoji">😊</button>
+              <button id="sendBtn" class="send-btn" aria-label="Send message">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Emoji Picker -->
+      <div class="emoji-picker" id="emojiPicker">
+        <div class="emoji-grid">
+          😊 😂 ❤️ 👋 🙏 🎉 🔥 ✨ 🌟 💡 👍 🙌 😍 🤔 😅 💬 📧 🔧 💰 ⚡
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script>
+  // Poll Ollama status every 30s while on chat page
+  setInterval(() => {
+    if (document.getElementById('chatPage').classList.contains('active')) {
+      checkOllamaStatus();
+    }
+  }, 30000);
+</script>
+</body>
+</html>
+
+
